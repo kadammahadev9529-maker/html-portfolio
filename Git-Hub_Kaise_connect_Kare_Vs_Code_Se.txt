@@ -1,0 +1,97 @@
+1.Open the Git firstly.
+Then Repogetry banao. sari files esi me store karenge.
+Profile(right cornor) pe click karake
+plus sign ka use karake add Repogetry karo.
+
+
+2.Now connect git with vs code.
+Terminal me likho 'git init'   matalab git ko initalise karo.
+
+3. Now ye sab kam vs code me kis folder me karenge esake liye command 'cd folder_name'  esase tum us folder me pohoch jaoge.
+
+4.Now we have to connect our account with vs code.
+to do this run command ' git config --global user.name "user_name"(jo ki github website pe hota hai) '
+
+4. phir email connect karo ye command run karake '  git config --global user.email "kadammahadev9529@gmail.com"  '
+
+5.'git remote' phir ye command run karo.  to output aayega 'origin'
+6.now git hum me konasi Repogetry connect karani hai. to  ye command run karo ' git remote add origin https://github.com/kadammahadev9529-maker/html-portfolio.git  // ye jo link hai vo github pe 'code'(left side me hai) phir green color me 'code' ka option hai usame 'HTTP' me jo link hai vo pest karo. 
+'
+
+7.phir connect huaa ki nahi ye cheak karane ke liye  ye command run karo 'git remote' and ab niche 'origin' aisa aana chahiye.
+
+8.Agar 'git remote -v ' ye command run karoge to  konasi Repogetry se connect huaa ye dikhayega.
+
+
+Now agr hame jo vaha pe like github pe Repogetry hai agar hamare system pe lani  hai to upar ke sab steps ke bad,
+9. git clone https://github.com/kadammahadev9529-maker/html-portfolio.git(vahi same upar Repogetry vala link ) ye command run karo. 
+and  same folder me vo aa jayengi sare code ki files.
+
+now man lo hamane eak 'index.html' file banayi then agar tum niche 'git status' ye command run karoge to Untracked file aise status aayega.
+10. to esako bhi trak karane ke liye 'git add index1.html'  ye command run karo. now hamari file "track" ho rahi hai.
+
+
+11.Now hame commit karana hai. Commit kya hai? Esaka matalab hai ki hamara code ready hai,server pe push karane ke liye.
+to write command git commit -m "First push"
+
+12. now ye command run karo  'git add <space> .'(Yaha pe "add" ke bad space hai and phir 'dot' hai.)
+13.
+'git add <space> .' ka matlab hai current project folder ki saari new aur modified files ko Git ke Staging Area mein add karna.
+Example:
+
+Maan lo tumhare project mein ye files hain:
+html-portfolio/
+│
+├── index.html
+├── style.css
+├── about.html
+└── images/
+    └── photo.png
+
+Tum command run karte ho:
+git add .
+To current folder ke andar ke saare changes staging area mein add ho jayenge.
+
+Bas ek important difference samjho:
+- Git mein add karna = git add .
+- Git mein permanently commit karna = git commit -m "message"
+- GitHub par upload karna = git push
+
+ALSO.
+Symbol	Meaning	    Explanation
+U	    Untracked	    New file hai, Git abhi track nahi kar raha.
+M	    Modified	    Existing file mein changes kiye hain.
+A	    Added	        File Git staging area mein add ho chuki hai.
+
+
+AUR EAK BAAT, Git automatically GitHub par changes save nahi karta. Tumhe manually commands run karni padengi.
+Jab bhi file mein changes karo, ye 3 steps follow karo:
+
+Step 1: Changes ko stage karo
+git add .
+
+Step 2: Commit karo
+git commit -m "Updated portfolio"
+Yahan message tum apne changes ke according likh sakte ho.
+
+Step 3: GitHub par push karo
+git push
+
+14. Now sara code github pe push karate hai.
+To ye command run karo 'git push origin  <Branch_Name>' .branch name ka matalab hai like git hub pe kis branch me code push karana hai. tum jis  Repogetry me code dalana chahate ho usi mai branch hoti hai. Repogetry
+me main pe click karoge to tumhe main phir branch aisa dikha jayega.(generally 'main' aisa name hota hai)
+
+15.Agar pahale baar kar rahe hoge to authanication ka eak popup aayega. usako done karo. (like email pe eak otp type se code aata hai.)
+
+
+
+
+
+
+
+
+
+
+
+
+
