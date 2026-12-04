@@ -1,3 +1,4 @@
+PART 1 (basic se How to connect, push and pull from VS code to Git-Hub )
 1.Open the Git firstly.
 Then Repogetry banao. sari files esi me store karenge.
 Profile(right cornor) pe click karake
@@ -83,15 +84,40 @@ me main pe click karoge to tumhe main phir branch aisa dikha jayega.(generally '
 
 15.Agar pahale baar kar rahe hoge to authanication ka eak popup aayega. usako done karo. (like email pe eak otp type se code aata hai.)
 
+Note:- Har samay file me changes karane se pahale pull request lena phir code change karo. directly vs code ki file change mat karana varana gadabad ho sakati hai. like ho sakata hai ki git ke code me changes kiye huye ho and vo vs code me save na ho.
+
+16.Pull request ke liye '   git pullorigin main  ' ('main' 'branch' name hai)
 
 
+PART 2 (Branching)
+
+1. Branching kya hoti hai?
+Branching ka matlab hai apne project ki main code se ek alag copy/working line banana, jisme hum changes kar sakte hain bina original code ko affect kiye.
+
+Maan lo tumne HTML, CSS se apni portfolio website banayi hai aur GitHub par upload kar di.
+
+Tumhari main branch hai:
+main branch
+    Original code
+Portfolio Website (Working Version)
+    new-feature branch
+New Navbar Design (Changes)
+    Ab tum new-feature branch me navbar ka design change kar sakte ho. Isse main branch ka original code affect nahi hoga.
+
+2. Branching ki jarurat kyo hai?
+Maan lo tum ek project par kaam kar rahe ho.
+    . Safe Experiment: Bina original code kharab kiye naye features bana sakte ho.
+    . Teamwork: Multiple developers alag-alag branches par kaam kar sakte hain.
+    . Bug Fixing: Website me koi bug hai to usko alag branch me fix kar sakte ho.
+    . Testing: Changes ko main project me add karne se pehle test kar sakte ho.
 
 
+3. esake liye (Alag branch banane ke liye) command 'git checkout -b <branch_Name>'
+kitane branches system me hai ye cheak arane ke liye 'git branches'command.
 
+4. Man lo ki hamane new branch banayi git 'checkout -b feature' and usame  phir example ke liye es file 'index1.html' me change kiye.
 
-
-
-
+5. change ke bad same vahi 3 steps. add, commit, push.
 
 
 
