@@ -143,7 +143,25 @@ NOTE:- Jab bhi aapako kuch naya add karana hai apane code me like man lo feature
 
 Now feature vali branch ko mearge karane ke liye. Sabase pahale tum us branch me shift karo jisame tumhe mearge karana hai. Phir jis branch ko merge karava na chahate ho usake liye command hai 'git merge <us branch_Ka_Nam_Jo_Branch_Merge_Karani_Hai>'. 
 
+8. Now Push karo. command do 'git push origin main'   Push nahi hoga kyo ki => vs code pe jo code hai usame hamane kuch changes kiya and branch bhi yahi pe merge kiyi na to git hub ko kya pata hai. so pahale PULL request lo.
+write command 'git pull origin main'   jaise hi ye karo ge to error messege aaye ga phir 'Ctrl' + 'C'  karo phir se vapas aa jao ge
 
+phir se 'push' request karo phir error aayega phir 'pull' request maro, Phir kahega changes ko commit karo to commit ke liye command hai  pahale to 'git add .' karo phir 'git commit -m " local system pe merging h5 add karake" '
+
+Now branches local system pe ache se merge ho chuki hai.
+
+
+PART 3 (Hard RESET)
+Agar man lo hame hamare kiya kaye changes me vapas jana ho to.
+
+1. pahale git hub me jao phir vaha par commit option hai. like '10 commit' usape  click karo. to dikhega ki us Repogetry pe ajatak kitane commits kiye gaye hia. man lo tumhe 3rd commit ka code vapas chahiye to ye karo.
+
+NOTE VVIMP :- Agar vs code me code likha VS code me save bhi kiya And bina  '. add' And 'commit' kiye aapane jo hai Hard reset kiya 
+To apaka likha sara code delet ho jayega. So jab bhi Hard Reset karo to dhyan rakho ki  Code ko add and commit jarur karo. 
+
+2.To Hard Reset karane ke liye us 3rd commit ke samane ka hex code copy karo and ye command chalao  'git reset --hard <hexcode>'
+To tum us 3rd commit pe pohoch jaoge. 
+"Dhyan rahe pahale sare branches ka code and other code bhi . add and commit karana compulsary hai nahi to uncommited code delet ho jayega.
 
 
 
