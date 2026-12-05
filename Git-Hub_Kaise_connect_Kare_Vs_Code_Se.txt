@@ -141,8 +141,12 @@ jaise hi tum ye likhoge "git checkout main " vaise hi tum 'main' branch pe pohoc
 
 NOTE:- Jab bhi aapako kuch naya add karana hai apane code me like man lo features add karane hai, to kya karo aise branches banao like 'feature' karake and phir features added code 'feature' vale branch pe rakho and 'main' original code mai branch pe. 
 
-Now feature vali branch ko mearge karane ke liye. Sabase pahale tum us branch me shift karo jisame tumhe mearge karana hai. Phir jis branch ko merge karava na chahate ho usake liye command hai 'git merge <us branch_Ka_Nam_Jo_Branch_Merge_Karani_Hai>'. 
+Now feature vali branch ko mearge karane ke liye. Sabase pahale tum us branch me shift karo jisame tumhe mearge karana hai. Phir jis branch ko merge karava na chahate ho usake liye command hai 'git merge <us_branch_Ka_Nam_Jo_Branch_Merge_Karani_Hai>'. 
 
+8. Now Push karo. command do 'git push origin main'   Push nahi hoga kyo ki => vs code pe jo code hai usame hamane kuch changes kiya and branch bhi yahi pe merge kiyi na to git hub ko kya pata hai. so pahale PULL request lo.
+write command 'git pull origin main'   jaise hi ye karo ge to error messege aaye ga phir 'Ctrl' + 'C'  karo phir se vapas aa jao ge
+
+phir se 'push' request karo phir error aayega phir 'pull' request maro, Phir kahega changes ko commit karo to commit ke liye command hai  pahale to 'git add .' karo phir 'git commit -m " local system pe merging h5 add karake" '
 
 
 
