@@ -117,6 +117,7 @@ kitane branches system me hai ye cheak arane ke liye 'git branches'command.
 
 4. Man lo ki hamane new branch banayi git 'checkout -b feature' and usame  phir example ke liye es file 'index1.html' me change kiye.
 
+(Merging Branches on git hub) 
 5. change ke bad same vahi 3 steps. add, commit, push.
 git add .
 git commit -m "branch cheak karane ke liye h3 add kiya file me "
@@ -125,3 +126,44 @@ git hub pe jake pull "compare & request" vala popup like green button pe click k
 kya changes kiye ye bhi dekhai dega file me. jab  "compare & request" ye karoge to.
 
 6. Now man lo hamane same 'index1.html' file me h4 add kiya(kuch to changes kiye) phir se same vahi 3 steps kiye,  steps kiye  . add, commit, push.
+Usake bad same. merge ka popup aaye ga. Agar nahi aay to hum kud banayege kaise?  Git hub pe hi Upar options hai like Code, Issu, Pull requests......(horizontal bar hai)
+Usame phir 'Pull requests' me jao phir  branches add karo like konasi kisake sath marge karani hai and phir  option aayega 'create pull requeste' phir same hai phichale 'pop' jaisa.
+
+(Merging Branches on local system / VS-code) 
+7. Pahale to cheak karo ki konase branch pe ho. command likho 'git branch'
+phir file me change kiye jo bhi karane hai.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
