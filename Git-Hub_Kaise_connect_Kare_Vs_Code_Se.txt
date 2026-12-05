@@ -118,6 +118,10 @@ kitane branches system me hai ye cheak arane ke liye 'git branches'command.
 4. Man lo ki hamane new branch banayi git 'checkout -b feature' and usame  phir example ke liye es file 'index1.html' me change kiye.
 
 5. change ke bad same vahi 3 steps. add, commit, push.
+git add .
+git commit -m "branch cheak karane ke liye h3 add kiya file me "
+git push origin feature
+git hub pe jake pull "compare & request" vala popup like green button pe click karake request acept karo. To esase kya hoga ki hamane ab eak nayi branch banayi called "features" and usape "main" branch vale code me hi 'h3(tag)' me changes karake push kiya bus.
+kya changes kiye ye bhi dekhai dega file me. jab  "compare & request" ye karoge to.
 
-
-
+6. Now man lo hamane same 'index1.html' file me h4 add kiya(kuch to changes kiye) phir se same vahi 3 steps kiye,  steps kiye  . add, commit, push.
