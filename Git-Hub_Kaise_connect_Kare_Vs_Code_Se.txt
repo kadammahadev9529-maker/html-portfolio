@@ -134,8 +134,14 @@ Usame phir 'Pull requests' me jao phir  branches add karo like konasi kisake sat
 phir file me change kiye jo bhi karane hai(Like hamane h5 add kiya)
 
 now phir same 2 steps kiye, . add, commit  abhi push nahi karana hai. 
+now  eak branch se dusare me shift karane ke liye command hai  ' git checkout <Jis_branch_pe_shift_karana_hai_us_branch_ka_NAME> ' 
 
+Man lo abhi tum feature vali branch pe ho,
+jaise hi tum ye likhoge "git checkout main " vaise hi tum 'main' branch pe pohoch jaooge and jo local system ke main branch pe code hai vahi aa jayega.
 
+NOTE:- Jab bhi aapako kuch naya add karana hai apane code me like man lo features add karane hai, to kya karo aise branches banao like 'feature' karake and phir features added code 'feature' vale branch pe rakho and 'main' original code mai branch pe. 
+
+Now feature vali branch ko mearge karane ke liye. Sabase pahale tum us branch me shift karo jisame tumhe mearge karana hai. Phir jis branch ko merge karava na chahate ho usake liye command hai 'git merge <us branch_Ka_Nam_Jo_Branch_Merge_Karani_Hai>'. 
 
 
 
