@@ -117,6 +117,7 @@ kitane branches system me hai ye cheak arane ke liye 'git branches'command.
 
 4. Man lo ki hamane new branch banayi git 'checkout -b feature' and usame  phir example ke liye es file 'index1.html' me change kiye.
 
+(Merging Branches on git hub) 
 5. change ke bad same vahi 3 steps. add, commit, push.
 git add .
 git commit -m "branch cheak karane ke liye h3 add kiya file me "
@@ -125,7 +126,10 @@ git hub pe jake pull "compare & request" vala popup like green button pe click k
 kya changes kiye ye bhi dekhai dega file me. jab  "compare & request" ye karoge to.
 
 6. Now man lo hamane same 'index1.html' file me h4 add kiya(kuch to changes kiye) phir se same vahi 3 steps kiye,  steps kiye  . add, commit, push.
+<<<<<<< HEAD
 
+=======
+>>>>>>> 15a9a677634addf55a52fe3e40cd54251d056888
 Usake bad same. merge ka popup aaye ga. Agar nahi aay to hum kud banayege kaise?  Git hub pe hi Upar options hai like Code, Issu, Pull requests......(horizontal bar hai)
 Usame phir 'Pull requests' me jao phir  branches add karo like konasi kisake sath marge karani hai and phir  option aayega 'create pull requeste' phir same hai phichale 'pop' jaisa.
 
@@ -146,6 +150,7 @@ Now feature vali branch ko mearge karane ke liye. Sabase pahale tum us branch me
 8. Now Push karo. command do 'git push origin main'   Push nahi hoga kyo ki => vs code pe jo code hai usame hamane kuch changes kiya and branch bhi yahi pe merge kiyi na to git hub ko kya pata hai. so pahale PULL request lo.
 write command 'git pull origin main'   jaise hi ye karo ge to error messege aaye ga phir 'Ctrl' + 'C'  karo phir se vapas aa jao ge
 
+<<<<<<< HEAD
 phir se 'push' request karo phir error aayega phir 'pull' request maro, Phir kahega changes ko commit karo to commit ke liye command hai  pahale to add 'git add .' karo phir commit karo 'git commit -m " local system pe merging h5 add karake" '
 
 Now branches local system pe ache se merge ho chuki hai.
@@ -162,6 +167,10 @@ To apaka likha sara code delet ho jayega. So jab bhi Hard Reset karo to dhyan ra
 To tum us 3rd commit pe pohoch jaoge. 
 "Dhyan rahe pahale sare branches ka code and other code bhi . add and commit karana compulsary hai nahi to uncommited code delet ho jayega.
 "
+=======
+phir se 'push' request karo phir error aayega phir 'pull' request maro, Phir kahega changes ko commit karo to commit ke liye command hai  pahale to 'git add .' karo phir 'git commit -m " local system pe merging h5 add karake" '
+
+>>>>>>> 15a9a677634addf55a52fe3e40cd54251d056888
 
 
 
