@@ -131,8 +131,9 @@ Usame phir 'Pull requests' me jao phir  branches add karo like konasi kisake sat
 
 (Merging Branches on local system / VS-code) 
 7. Pahale to cheak karo ki konase branch pe ho. command likho 'git branch'
-phir file me change kiye jo bhi karane hai.
+phir file me change kiye jo bhi karane hai(Like hamane h5 add kiya)
 
+now phir same 2 steps kiye, . add, commit  abhi push nahi karana hai. 
 
 
 
